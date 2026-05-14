@@ -1,6 +1,3 @@
-# TechKraft Candidate Review Dashboard
-
-A full-stack internal recruitment review tool built for the TechKraft take-home assignment. It includes a FastAPI backend, SQLite persistence, JWT authentication, role-based access control, a React/Vite dashboard, mock AI summary generation with a visible loading state, Docker Compose, tests, and documentation.
 
 ## What is included
 
